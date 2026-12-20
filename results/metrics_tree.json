@@ -1,0 +1,55 @@
+{
+  "model": "tree",
+  "dataset": "breast_cancer_wisconsin (sklearn)",
+  "n_train": 455,
+  "n_test": 114,
+  "positive_class": "malignant",
+  "from_scratch": {
+    "accuracy": 0.9123,
+    "precision": 0.8478,
+    "recall": 0.9286,
+    "f1": 0.8864,
+    "fit_seconds": 0.014
+  },
+  "sklearn": {
+    "accuracy": 0.9211,
+    "precision": 0.8667,
+    "recall": 0.9286,
+    "f1": 0.8966,
+    "fit_seconds": 0.005
+  },
+  "confusion_matrix_from_scratch": [
+    [
+      39,
+      3
+    ],
+    [
+      7,
+      65
+    ]
+  ],
+  "tree_depth": 5,
+  "tree_leaves": 15,
+  "top_features": [
+    [
+      "worst radius",
+      0.7207
+    ],
+    [
+      "worst concave points",
+      0.1188
+    ],
+    [
+      "texture error",
+      0.0539
+    ],
+    [
+      "worst texture",
+      0.0315
+    ],
+    [
+      "worst concavity",
+      0.0167
+    ]
+  ]
+}

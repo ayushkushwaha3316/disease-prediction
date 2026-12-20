@@ -1,0 +1,32 @@
+[
+  {
+    "n": 250,
+    "sorted_ms": 0.043,
+    "naive_ms": 2.901,
+    "speedup": 68.0
+  },
+  {
+    "n": 500,
+    "sorted_ms": 0.053,
+    "naive_ms": 5.651,
+    "speedup": 107.1
+  },
+  {
+    "n": 1000,
+    "sorted_ms": 0.088,
+    "naive_ms": 12.469,
+    "speedup": 141.2
+  },
+  {
+    "n": 2000,
+    "sorted_ms": 0.176,
+    "naive_ms": 28.978,
+    "speedup": 164.2
+  },
+  {
+    "n": 4000,
+    "sorted_ms": 0.175,
+    "naive_ms": 71.316,
+    "speedup": 407.4
+  }
+]
